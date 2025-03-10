@@ -30,3 +30,5 @@ Walk through a user experience to formalize your solution. Feel free to include 
 | Week 5   | April 14 | 5-Min Progress Presentation (**DUE 2:30**)<br>  Rough Draft App Note (**Due 10:00 PM**)       | Present + Final Presentation             | Present + Final Presentation                      | Present + Final Presentation                                         |
 | Week 6   | April 21 | Repo Check #3 (**DUE 5:30**)                                                                  | Test Pipeline                            | Test Pipeline                                     | Test Pipeline                                                        |
 | Week 7   | May 2    | **All DUE 4:00 PM:**<br> Final Presentation<br> Final Project Code<br> Final Application Note | Present                                  | Present                                           | Present                                                              |
+
+## References
