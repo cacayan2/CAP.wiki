@@ -8,10 +8,12 @@
 
 ## Goals & Non-Goals
 
-Goals should:
-describe how the user will benefit from your project 
-specify how you will measure success
-Non-Goals are equally important to describe which problems you won’t be fixing so everyone is on the same page.
+Goals 
+* Build a pipeline to automate colocalization analysis of genes of interest from GWAS/TWAS (assuming gene or region list is given as input) 
+* Code will take column name arguments to work with differently formatted GWAS and QTL data files 
+
+Non-Goals
+* Tool will look through summary stats to find the sites of interest itself
 
 ## Proposed Solution
 
