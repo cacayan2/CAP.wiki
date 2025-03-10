@@ -19,12 +19,9 @@ Walk through a user experience to formalize your solution. Feel free to include 
 
 ## Milestones
 
-A list of measurable checkpoints. This is essential to determine if you are on-track to complete the project or if you are falling behind. My recommendation: determine your milestones after you have written the rest of your design doc. Weekly milestones are recommended as they will keep your team on task. Your team’s milestones will also be highlighted in your initial group presentation.
-
-
 | **Week** | **Day**  | **Deadlines**                                                                                 | **Cian**                                 | **Emil**                                          | **Richa**                                                            |
 |----------|----------|-----------------------------------------------------------------------------------------------|------------------------------------------|---------------------------------------------------|----------------------------------------------------------------------|
-| Week 1   | March 17 | Design Document<br> Initial Group Presentation                                                | Exploratory Analysis (6,7)<br>PowerPoint | Exploratory Analysis (4,5)<br>Overview<br>Context | Exploratory Analysis<br>Goals/Non-Goals (1,2,3)<br>Proposed Solution |
+| Week 1   | March 17 | Design Document<br> Initial Group Presentation                                                | Exploratory Analysis (6,7)<br>PowerPoint | Exploratory Analysis (4,5)<br> DD: Overview, Context | Exploratory Analysis (1,2,3)<br>DD: Goals/Non-Goals, Proposed Solution |
 | Week 2   | March 24 | Repo Check #1 (**DUE 5:30**)<br>Split Responsibilities                                        | Work on Pipeline<br>Work on Presentation | Work on Pipeline<br>Work on Presentation          | Work on Pipeline<br>Work on Presentation                             |
 | Week 3   | March 31 | 5-Min Progress Presentation                                                                   | Work on Pipeline                         | Work on Pipeline                                  | Work Pipeline                                                        |
 | Week 4   | April 7  | Repo Check #2 (**DUE 5:30**)<br>Easter Break (No Class)                                       | Work on Presentation + App Note          | Work on Presentation + App Note                   | Work on Presentation + App Note                                      |
