@@ -22,7 +22,13 @@ Tam, V., Patel, N., Turcotte, M., Bossé, Y., Paré, G., & Meyre, D. (2019). Ben
 Zhao, S., Crouse, W., Qian, S., Luo, K., Stephens, M., & He, X. (2024). Adjusting for genetic confounders in transcriptome-wide association studies improves discovery of risk genes of complex traits. Nature genetics, 56(2), 336–347. https://doi.org/10.1038/s41588-023-01648-9
 
 ## Context
+This pipeline is designed to be a user-intuitive implementation of colocalization, which can accept a number of QTL data types and GWAS data/statistics in order to determine potential molecular mechanisms and  features that underly complex traits. The test data used in this analysis seeks to colocalize GWAS data with pQTL/eQTL data in order to determine complex traits associated with cancer susceptibility (similar to a study performed by Gregga et al., 2023). However, this pipeline is designed to detect cis-related elements of genes (by detecting overlapping genetic markers in a set region) in a general case (examples provided were hard-coded for an ad-hoc colocalization analysis). 
 
+### References
+
+Gregga, I., Pharoah, P. D. P., Gayther, S. A., Manichaikul, A., Im, H. K., Kar, S. P., Schildkraut, J. M., & Wheeler, H. E. (2023). Predicted Proteome Association Studies of Breast, Prostate, Ovarian, and Endometrial Cancers Implicate Plasma Protein Regulation in Cancer Susceptibility. Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology, 32(9), 1198–1207. https://doi.org/10.1158/1055-9965.EPI-23-0309
+
+### References
 
 ## Goals & Non-Goals
 
