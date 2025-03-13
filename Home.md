@@ -28,8 +28,6 @@ This pipeline is designed to be a user-intuitive implementation of colocalizatio
 
 Gregga, I., Pharoah, P. D. P., Gayther, S. A., Manichaikul, A., Im, H. K., Kar, S. P., Schildkraut, J. M., & Wheeler, H. E. (2023). Predicted Proteome Association Studies of Breast, Prostate, Ovarian, and Endometrial Cancers Implicate Plasma Protein Regulation in Cancer Susceptibility. Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology, 32(9), 1198–1207. https://doi.org/10.1158/1055-9965.EPI-23-0309
 
-### References
-
 ## Goals & Non-Goals
 
 Goals 
