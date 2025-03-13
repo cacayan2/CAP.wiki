@@ -1,7 +1,25 @@
 # Design Document
+## Authors: Emil Cacayan, Cian Dotson, Richa Patel
+
 ## Overview
 
+One of the biggest forays of all branches of biology is a characterization and exploration of the different aspects of the central dogma of biology. For geneticists in particular, one of the most salient investigations both in the realm of research and clinical application is finding causality between genotype and phenotype. There are two tools most popularly used to explore this relationship: genome-wide association studies (GWAS) and transcriptome-wide association studies (TWAS). 
 
+GWAS seeks to link molecular markers (such as SNP's or microsatellites) with a corresponding phenotypic representation with a statistical hypothesis test such as an $F$-test, and because multiple regressions are run across the entire genome, an error-corrected $p$-value is used to determine significance of a variant (Dehghan, 2018). This allows researchers to pinpoint regions of a genome that may be associated with a particular phenotype. TWAS is similar to GWAS, but rather than use phenotype as the response to run statistical analysis for significance on, TWAS uses GWAS results to associate genes/features with gene expression  (Evans et al., 2024). This allows researchers to identify associations at the gene level and to evaluate molecular mechanisms through which genetic variation affects the phenotype, increasing interpretability and makes the results of GWAS more robust in studying gene-trait associations, adding additional continuity in exploring the relationship between genotype and phenotype. 
+
+Both GWAS and TWAS come with their own limitations - GWAS alone can open the discussion for particular regions of the genome which may be associated with complex traits, but does not provide any information about biological mechanisms and more important causality (Tam et al., 2019). Both GWAS and TWAS provide information linking different parts of the central dogma, but provide very little information about causality, especially for variants affected by high linkage disequilibrium (LD, variants that are highly correlated with each other) or pleiotropy (a gene associated with more than one unrelated effect) (Zhao et al., 2024). This pipeline seeks to reduce the effects of the limitations of GWAS and TWAS by testing for shared genetic signals between GWAS and QTL data using colocalization, a process by which overlapping causal variants detected in GWAS and TWAS are identified, helping to identify genes/features not only associated with a trait but also have their expression influenced by the same variants (Hukku et al., 2022). 
+
+### References
+
+Dehghan A. (2018). Genome-Wide Association Studies. Methods in molecular biology (Clifton, N.J.), 1793, 37–49. https://doi.org/10.1007/978-1-4939-7868-7_4
+
+Evans, P., Nagai, T., Konkashbaev, A., Zhou, D., Knapik, E. W., & Gamazon, E. R. (2024). Transcriptome-Wide Association Studies (TWAS): Methodologies, Applications, and Challenges. Current protocols, 4(2), e981. https://doi.org/10.1002/cpz1.981
+
+Hukku, A., Sampson, M. G., Luca, F., Pique-Regi, R., & Wen, X. (2022). Analyzing and reconciling colocalization and transcriptome-wide association studies from the perspective of inferential reproducibility. American journal of human genetics, 109(5), 825–837. https://doi.org/10.1016/j.ajhg.2022.04.005
+
+Tam, V., Patel, N., Turcotte, M., Bossé, Y., Paré, G., & Meyre, D. (2019). Benefits and limitations of genome-wide association studies. Nature reviews. Genetics, 20(8), 467–484. https://doi.org/10.1038/s41576-019-0127-1
+
+Zhao, S., Crouse, W., Qian, S., Luo, K., Stephens, M., & He, X. (2024). Adjusting for genetic confounders in transcriptome-wide association studies improves discovery of risk genes of complex traits. Nature genetics, 56(2), 336–347. https://doi.org/10.1038/s41588-023-01648-9
 
 ## Context
 
@@ -30,5 +48,3 @@ Walk through a user experience to formalize your solution. Feel free to include 
 | Week 5   | April 14 | 5-Min Progress Presentation (**DUE 2:30**)<br>  Rough Draft App Note (**Due 10:00 PM**)       | Present + Final Presentation             | Present + Final Presentation                      | Present + Final Presentation                                         |
 | Week 6   | April 21 | Repo Check #3 (**DUE 5:30**)                                                                  | Test Pipeline                            | Test Pipeline                                     | Test Pipeline                                                        |
 | Week 7   | May 2    | **All DUE 4:00 PM:**<br> Final Presentation<br> Final Project Code<br> Final Application Note | Present                                  | Present                                           | Present                                                              |
-
-## References
