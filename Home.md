@@ -39,7 +39,70 @@ Non-Goals
 
 ## Proposed Solution
 
-Walk through a user experience to formalize your solution. Feel free to include many sub-sections and diagrams. Diagrams can include hand-drawn pics you take a photo of with your phone. This doesn’t have to be fancy. Flowchart symbols may be useful, but not required. Provide a big picture first, then fill in lots of details. Aim for a world where you can write this, then take a vacation off the grid, and another member of the team can just read it and implement the solution as you described.This section will vary based upon the type of solution you are developing. For instance, database development would include lists of tables and data stored. A web interface would focus on the page(s) to be developed and walk-through a ‘typical’ user (use case). For analysis pipelines, walk through the steps of the analysis; existing tools used must be listed with their dependencies and careful attention must be paid to inputs/outputs of existing tools. Tasks should be ranked in order of their importance. This will help you set your milestones and determine what tasks should be tackled first.
+**Step 1: Input Data Preparation**
+
+Inputs Required:
+* List of SNPs/genes of interest (plain text or CSV format)
+    * Single-column list of SNPs (rsIDs) or gene names
+* QTL summary statistics (TSV or CSV)
+    * Columns must include SNP ID, beta, standard error, sample size, MAF, and trait variance
+* GWAS summary statistics (TSV or CSV)
+    * Columns must include SNP ID, beta, standard error, sample size, MAF, and trait variance
+
+**Step 2: Data Retrieval and Cleaning**
+
+* Extract appropriate protein identifiers (if needed) using grep or string-matching
+* Load required libraries:
+    * `data.table` for data handling
+    * `dplyr` for data manipulation
+    * `coloc` for colocalization analysis
+    * `hash` for efficient handling of nucleotide complements
+* Read QTL and GWAS datasets using `fread()`
+* Merge datasets (pQTL and GWAS) by matching SNP IDs
+* Filter out ambiguous SNPs (A/T or C/G) using a filtering function
+* Manage allele flips using `hash` for complement lookup
+* Correct flipped beta values by multiplying by -1 to maintain consistent effect direction
+
+**Step 3: Summary Statistics Formatting**
+
+* Format GWAS and QTL data into specific list structures required by the coloc package:
+    * gwascoloc: beta, variance, SNP ID, and genomic position
+    * pqtlcoloc: beta, variance, sample size, MAF, and sdY (trait standard deviation)
+* Implement a `plot_dataset()` function for visual quality control of data alignment
+
+**Step 4: Single Variant Coloc Analysis `(coloc.abf)`**
+
+* Run `coloc.abf()` to test for shared causal variants
+* Capture key outputs:
+    * PP.H0 (no association)
+    * PP.H1 (QTL-only association)
+    * PP.H2 (GWAS-only association)
+    * PP.H3 (distinct causal variants)
+    * PP.H4 (shared causal variant)
+* Implement a threshold to highlight results with PP.H4 > 0.5 as significant
+* Include a sensitivity check to identify borderline cases
+
+**Step 5: Adding LD info to data frames**
+
+* Integrate LD information from genome data (1000 Genomes)
+* Extract desired SNPs using PLINK, then load PLINK .raw data as a genotype matrix in R.
+* Adjust SNP list column names to match coloc data.
+* Filter ambiguous SNPs and correct flipped beta values as before
+
+**Step 6: Multiple Variant Coloc Analysis `(coloc.susie)`**
+
+* Run susie on each df and then run `coloc.susie()` to account for multiple causal variants in each region
+    * Requires the previously formatted gwascoloc and pqtlcoloc datasets, plus the LD matrix generated from genotype data.
+
+**Step 7: Result Compilation and Visualization**
+
+* Create comprehensive result (single variant and multiple variants) tables that include:
+    * SNP ID
+    * Genomic coordinates
+    * PP.H3 and PP.H4 values
+* Generate `Locuscomparer` plots for significant regions (PP.H4 > 0.5)
+* Organize results into structured folders
+
 
 ## Milestones
 
