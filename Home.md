@@ -75,8 +75,8 @@ Inputs Required:
 * Run `coloc.abf()` to test for shared causal variants
 * Capture key outputs:
     * PP.H0 (no association)
-    * PP.H1 (QTL-only association)
-    * PP.H2 (GWAS-only association)
+    * PP.H1 (trait 1 association)
+    * PP.H2 (traint 2 association)
     * PP.H3 (distinct causal variants)
     * PP.H4 (shared causal variant)
 * Implement a threshold to highlight results with PP.H4 > 0.5 as significant
