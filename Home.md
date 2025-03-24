@@ -36,6 +36,7 @@ Goals
 
 Non-Goals
 * Tool will look through summary stats to find the sites of interest itself
+* Explore `biomaRt` tool for obtaining rsid's for SNP identification
 
 ## Proposed Solution
 
